@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPIX | Магазин одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SHOP<span>IX</span></div>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#shirts">Рубашки</a>
+        <a href="#pants">Брюки</a>
+        <a href="#shoes">Кроссовки</a>
+    </nav>
+    <button class="cart" onclick="showCart()">
+        Корзина (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="small">НОВАЯ КОЛЛЕКЦИЯ 2026</p>
+        <h1>Твой стиль.<br><span>Твои правила.</span></h1>
+        <p>Открой для себя коллекцию стильной одежды
+        и современной обуви.</p>
+        <a href="#shirts" class="btn">Смотреть коллекцию</a>
+    </div>
+</section>
+
+<section class="products" id="shirts">
+    <h2>Рубашки</h2>
+    <p class="subtitle">50 стильных моделей</p>
+    <div class="product-grid" id="shirtProducts"></div>
+</section>
+
+<section class="products" id="pants">
+    <h2>Брюки</h2>
+    <p class="subtitle">50 современных моделей</p>
+    <div class="product-grid" id="pantsProducts"></div>
+</section>
+
+<section class="products" id="shoes">
+    <h2>Кроссовки</h2>
+    <p class="subtitle">50 моделей обуви</p>
+    <div class="product-grid" id="shoeProducts"></div>
+</section>
+
+<section class="cart-section" id="cartSection">
+    <h2>Моя корзина</h2>
+    <div id="cartItems">Корзина пока пустая.</div>
+    <h3>Итого: <span id="total">0</span> сомони</h3>
+    <button class="btn" onclick="checkout()">Оформить заказ</button>
+</section>
+
+<footer>
+    <h2>SHOPIX</h2>
+    <p>Твой стиль — твоя индивидуальность.</p>
+    <p>© 2026 SHOPIX. Все права защищены.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
